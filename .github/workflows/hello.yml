@@ -1,15 +1,20 @@
-name: My First GitHub Actions Workflow
-on:
-push:
-branches:
--main
-workflow_dispatch:
-jobs:
-first-job:
-runs-on: ubuntu-largest
-steps:
-- name: Display Welcome Message
-run: echo "Hello! My First GitHub Actions Workflow"
 
--name: Display Success Message
-run: echo "GitHub Actions is Working Successfully!."
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display Welcome Message
+        run: echo "Hello! My First GitHub Actions Workflow"
+
+      - name: Display Success Message
+        run: echo "GitHub Actions is Working Successfully!"
